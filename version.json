@@ -1,14 +1,18 @@
 {
   "app": "MrOneQuanLy",
-  "version": "1.1.0",
-  "tag": "v1.1.0",
+  "version": "1.2.0",
+  "tag": "v1.2.0",
   "release_date": "2026-12-07",
-  "installer": "MrOneQuanLy_Setup_1.1.0.exe",
-  "sha256": "4378817c251b74e322c2c48cd181e7af2c301cf952abaa4844de9a55a5b60de2",
-  "size_bytes": 15877203,
+  "installer": "MrOneQuanLy_Setup_1.2.0.exe",
+  "sha256": "ffca6d80e1e73c668b5cfcafb3850b086a2fd188b8b4f93db0e5785f5217da19",
+  "size_bytes": 16058967,
   "signed": false,
-  "download_url": "https://github.com/nguyenkhoi23930-jpg/MrOneQuanLy/releases/download/v1.1.0/MrOneQuanLy_Setup_1.1.0.exe",
-  "release_url": "https://github.com/nguyenkhoi23930-jpg/MrOneQuanLy/releases/tag/v1.1.0",
+  "download_url": "https://github.com/nguyenkhoi23930-jpg/MrOneQuanLy/releases/download/v1.2.0/MrOneQuanLy_Setup_1.2.0.exe",
+  "release_url": "https://github.com/nguyenkhoi23930-jpg/MrOneQuanLy/releases/tag/v1.2.0",
   "min_supported_version": "1.0.0",
-  "notes": "- Mới: trang Duyệt từ điện thoại — app MrOne Mobile 1.1.0 gửi yêu cầu thêm / sửa / xóa kèo, máy tính bấm DUYỆT mới áp dụng\n- Duyệt đi qua đúng đường lưu kèo: kiểm tra kỳ đã chốt, backup trước, xóa vào Thùng rác, tự đồng bộ\n- Cảnh báo khi kèo đã bị sửa trên máy tính sau khi điện thoại gửi; điện thoại hủy thì không áp dụng\n- Đẩy bản chuẩn / khôi phục Cloud version giữ nguyên yêu cầu từ điện thoại"
+  "notes": "- Sửa lỗi đồng bộ: Cloud nhiều hơn 1000 dòng thì máy tính chỉ đọc được 1000 dòng cũ nhất (có thể thiếu dữ liệu / hiểu nhầm là đã xóa). Giờ đọc chia trang, đủ mọi dòng\n- Bảo mật: máy tính và điện thoại dùng KHÓA RIÊNG. Sau khi chạy SQL phân quyền trên Supabase, khóa điện thoại chỉ đọc + gửi yêu cầu chờ duyệt\n- Tự dọn yêu cầu điện thoại đã xử lý quá 60 ngày trên Cloud\n- Cập nhật tự động chỉ cài bộ cài khi version.json có CHỮ KÝ đúng của MrOne\n- Tách mã nguồn: phần logic (mrone_core.py) test được không cần giao diện; thêm GitHub Actions chạy test",
+  "mobile_apk": "MrOneMobile_1.2.0.apk",
+  "mobile_apk_sha256": "741d0dca16dd4ff29f23511ba07ea0a71515061748e0a06c403a38461d20ec6d",
+  "mobile_apk_url": "https://github.com/nguyenkhoi23930-jpg/MrOneQuanLy/releases/download/v1.2.0/MrOneMobile_1.2.0.apk",
+  "signature": "b14ad27b99078b44b221846b85bcc35433ef4006e84bf3469631347fbaedf1a27df60a754fe1ef86e805d9dd6cb4d0cae5e5307eacc95e920c7bb43ac956890f"
 }
